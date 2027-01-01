@@ -12,8 +12,8 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2(astro@4.16.18(rollup@4.39.0)(typescript@5.6.2))
       '@fontsource/lato':
-        specifier: ^5.1.0
-        version: 5.1.0
+        specifier: ^6.0.0
+        version: 6.0.2
       astro:
         specifier: ^4.16.1
         version: 4.16.18(rollup@4.39.0)(typescript@5.6.2)
@@ -308,8 +308,8 @@ packages:
   '@expressive-code/plugin-text-markers@0.35.6':
     resolution: {integrity: sha512-/k9eWVZSCs+uEKHR++22Uu6eIbHWEciVHbIuD8frT8DlqTtHYaaiwHPncO6KFWnGDz5i/gL7oyl6XmOi/E6GVg==}
 
-  '@fontsource/lato@5.1.0':
-    resolution: {integrity: sha512-wYa/DeUS/WuaJoR/vY+v74W6gtOm98DgoRdSj4FuMXe0E0XYGAEVOgh+DxusJR3EglRZU6ZZDF7vZ881vV1KGA==}
+  '@fontsource/lato@6.0.2':
+    resolution: {integrity: sha512-3+imT9z3aL//HXctq9Z4sEyDZir4cETVosMkTs6bNHwqoTvpEElr/PHp84CrS6IibByUYsFEVGW97n+iwG34pg==}
 
   '@img/sharp-darwin-arm64@0.33.5':
     resolution: {integrity: sha512-UT4p+iz/2H4twwAoLCqfA9UH5pI6DggwKEGuaPy7nCVQ8ZsiY5PIcrRvD1DzuY3qYL07NtIQcWnBSY/heikIFQ==}
@@ -1999,6 +1999,7 @@ packages:
   tsconfck@3.1.5:
     resolution: {integrity: sha512-CLDfGgUp7XPswWnezWwsCRxNmgQjhYq3VXHM0/XIRxhVrKw0M1if9agzryh1QS3nxjCROvV+xWxoJO1YctzzWg==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -2521,7 +2522,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.35.6
 
-  '@fontsource/lato@5.1.0': {}
+  '@fontsource/lato@6.0.2': {}
 
   '@img/sharp-darwin-arm64@0.33.5':
     optionalDependencies:
